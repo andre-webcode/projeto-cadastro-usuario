@@ -1,0 +1,20 @@
+.card{
+    display: flex;
+    align-items: center;
+    background-color: #f5ebeb;
+    border-radius: 0.8rem;
+    gap:10px;
+    margin-bottom: 10px;
+    padding: 1rem 1.5rem;
+}
+
+.img{
+    width: 4rem;
+    height: 4rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.card-inf{
+    
+}
